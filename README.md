@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة purser_client للغة APL
 
 مكتبة purser_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `purser_client`.
